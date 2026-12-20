@@ -1,0 +1,19 @@
+pkgname=lumin-vpn-bin
+pkgver=1.0.1
+pkgrel=1
+pkgdesc="Minimalist sing-box VPN client with Hysteria2, TUN, Proxy and split tunneling"
+arch=('x86_64' 'aarch64')
+url="https://github.com/mazzzke21/Lumin"
+license=('MIT')
+depends=('gtk3' 'nss' 'alsa-lib' 'libxss')
+source_x86_64=("https://github.com/mazzzke21/Lumin/releases/download/v${pkgver}/Lumin-${pkgver}-Linux-x64.tar.gz")
+source_aarch64=("https://github.com/mazzzke21/Lumin/releases/download/v${pkgver}/Lumin-${pkgver}-Linux-arm64.tar.gz")
+sha256sums_x86_64=('SKIP')
+sha256sums_aarch64=('SKIP')
+
+package() {
+  install -dm755 "${pkgdir}/opt/lumin"
+  cp -a "${srcdir}/Lumin-${pkgver}-Linux-"*/* "${pkgdir}/opt/lumin/" 2>/dev/null || cp -a "${srcdir}"/* "${pkgdir}/opt/lumin/"
+  install -dm755 "${pkgdir}/usr/bin"
+  ln -sf "/opt/lumin/lumin-vpn" "${pkgdir}/usr/bin/lumin"
+}

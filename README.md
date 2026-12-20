@@ -35,13 +35,34 @@
 
 Скачай готовую сборку для своей системы на странице **[Releases](../../releases)**:
 
-| Платформа | Файлы |
-| --- | --- |
-| **Windows (x64)** | `Lumin-*-Windows-x64-portable.exe` (без установки), `Lumin-*-Windows-x64-nsis.exe` (установщик), `Lumin-*-Windows-x64-zip.zip` |
-| **Windows (ARM64)** | `Lumin-*-Windows-arm64-portable.exe` |
-| **macOS (Apple Silicon M1–M4)** | `Lumin-*-macOS-arm64.dmg` |
-| **macOS (Intel)** | `Lumin-*-macOS-x64.dmg` |
-| **Linux (x64 / ARM64)** | `Lumin-*-Linux-*.AppImage`, `Lumin-*-Linux-*.deb` |
+| Платформа | Дистрибутивы / Архитектура | Файлы |
+| --- | --- | --- |
+| **Windows** | Windows 10 / 11 (x64, ARM64) | `Lumin-*-Windows-x64-Portable.exe`, `Lumin-*-Windows-x64-nsis.exe` (установщик), `Lumin-*-Windows-x64.zip` |
+| **Linux (универсальный)** | Любой дистрибутив (x64, ARM64) | `Lumin-*-Linux-*.AppImage`, `Lumin-*-Linux-*.tar.gz` |
+| **Arch Linux** | Arch, Manjaro, EndeavourOS, CachyOS, SteamOS | `Lumin-*-Linux-*.pacman` (или `packaging/arch/PKGBUILD`) |
+| **Debian / Ubuntu / Mint** | Linux Mint, Ubuntu, Debian, Pop!_OS, Kali | `Lumin-*-Linux-*.deb` |
+| **Fedora / RHEL / SUSE** | Fedora, RHEL, CentOS, openSUSE | `Lumin-*-Linux-*.rpm` |
+| **macOS** | Apple Silicon (M1–M4) и Intel | `Lumin-*-macOS-arm64.dmg`, `Lumin-*-macOS-x64.dmg` |
+
+### Быстрая установка на Linux
+
+- **Arch / Manjaro / EndeavourOS:**
+  ```bash
+  sudo pacman -U Lumin-1.0.1-Linux-x64.pacman
+  ```
+- **Linux Mint / Ubuntu / Debian:**
+  ```bash
+  sudo apt install ./Lumin-1.0.1-Linux-x64.deb
+  ```
+- **Fedora / openSUSE:**
+  ```bash
+  sudo dnf install ./Lumin-1.0.1-Linux-x64.rpm
+  ```
+- **Любой Linux (AppImage):**
+  ```bash
+  chmod +x Lumin-1.0.1-Linux-x64.AppImage
+  ./Lumin-1.0.1-Linux-x64.AppImage
+  ```
 
 > **Подсказка для Windows:** для режима **Системный Прокси** права администратора не нужны. Для **Полного VPN (TUN)** нажми кнопку **«Запустить от админа (TUN)»** в правом верхнем углу приложения.
 
