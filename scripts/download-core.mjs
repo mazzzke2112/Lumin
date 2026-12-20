@@ -56,10 +56,7 @@ async function main() {
 
   if (ext === 'zip') {
     if (process.platform === 'win32') {
-      execSync(
-        `powershell -NoProfile -Command "Expand-Archive -Path '${archivePath}' -DestinationPath '${extractDir}' -Force"`,
-        { stdio: 'inherit' }
-      );
+      execSync(`tar -xf "${archivePath}" -C "${extractDir}"`, { stdio: 'inherit' });
     } else {
       execSync(`unzip -o "${archivePath}" -d "${extractDir}"`, { stdio: 'inherit' });
     }

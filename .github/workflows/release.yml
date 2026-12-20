@@ -33,7 +33,7 @@ jobs:
             arch: arm64
             build_cmd: npx electron-builder --mac --arm64 --publish never
           - os: macos
-            runner: macos-13
+            runner: macos-latest
             platform: darwin
             arch: x64
             build_cmd: npx electron-builder --mac --x64 --publish never

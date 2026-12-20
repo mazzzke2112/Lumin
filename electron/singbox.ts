@@ -793,7 +793,7 @@ export class SingboxManager {
     this.statsTimer = setInterval(async () => {
       if (this.status.state !== 'connected') return;
       try {
-        const res = await fetch(`http:
+        const res = await fetch(`http://127.0.0.1:${this.clashApiPort}/connections`);
         if (!res.ok) return;
         const data = (await res.json()) as any;
         const upTotal = Number(data.uploadTotal) || 0;
