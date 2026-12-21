@@ -2,6 +2,8 @@
   "name": "lumin-vpn",
   "version": "1.0.1",
   "description": "Lumin — modern flat minimalist VPN client powered by sing-box with Hysteria2, VLESS Reality, subscription spoofing (Incy/Happ), TUN & Proxy modes, and split tunneling",
+  "author": "mazzzke21 <mazzzke21@users.noreply.github.com>",
+  "homepage": "https://github.com/mazzzke2112/Lumin",
   "main": "dist-electron/main.js",
   "license": "MIT",
   "scripts": {
@@ -60,10 +62,14 @@
         { "target": "nsis", "arch": ["x64"] },
         { "target": "zip", "arch": ["x64"] }
       ],
-      "artifactName": "Lumin-${version}-Windows-${arch}-${target}.${ext}",
+      "artifactName": "Lumin-${version}-Windows-${arch}.${ext}",
       "requestedExecutionLevel": "asInvoker"
     },
+    "portable": {
+      "artifactName": "Lumin-${version}-Windows-${arch}-Portable.${ext}"
+    },
     "nsis": {
+      "artifactName": "Lumin-${version}-Windows-${arch}-Setup.${ext}",
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
@@ -79,6 +85,7 @@
     },
     "linux": {
       "category": "Network",
+      "maintainer": "mazzzke21 <mazzzke21@users.noreply.github.com>",
       "target": [
         { "target": "AppImage", "arch": ["x64", "arm64"] },
         { "target": "deb", "arch": ["x64", "arm64"] },
