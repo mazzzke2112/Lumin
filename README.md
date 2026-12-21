@@ -12,9 +12,6 @@
   <a href="https://github.com/mazzzke2112/Lumin/releases">
     <img src="https://img.shields.io/github/downloads/mazzzke2112/Lumin/total?style=flat-square&label=Downloads&color=success" alt="Total Downloads" />
   </a>
-  <a href="https://github.com/mazzzke2112/Lumin/actions">
-    <img src="https://img.shields.io/github/actions/workflow/status/mazzzke2112/Lumin/build.yml?style=flat-square&label=Build" alt="Build Status" />
-  </a>
   <img src="https://img.shields.io/badge/Core-sing--box-0ea5e9?style=flat-square" alt="sing-box" />
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square" alt="Platforms" />
   <a href="LICENSE">
